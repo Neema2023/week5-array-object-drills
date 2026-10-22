@@ -4,11 +4,10 @@
   "description": "Week 5 Workshop 1 - Array and Object Manipulation Drills",
   "type": "module",
   "scripts": {
-    "start": "node drills.js",
-    
-  "dev": "vite",
-  "build": "vite build",
-  "preview": "vite preview"
+    "start": "node init && node drills.js",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "preview": "vite preview"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.3",
